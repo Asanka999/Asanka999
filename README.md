@@ -59,9 +59,9 @@
 <table align="center">
 <tr border="none">
 <td width="50%" align="center">
-  <img  align="center"  src="https://github-readme-stats.vercel.app/api?username=RashmiDulashani&theme=dark&show_icons=true&count_private=true" />
+  <img  align="center"  src="https://github-readme-stats.vercel.app/api?username=Asanka999&theme=dark&show_icons=true&count_private=true" />
   <br></br>
-  <img  title="🔥 Get streak stats for your profile at git.io/streak-stats" alt="Mark streak" src="https://github-readme-streak-stats.herokuapp.com/?user=RashmiDulashani&theme=dark&hide_border=false" /> 
+  <img  title="🔥 Get streak stats for your profile at git.io/streak-stats" alt="Mark streak" src="https://github-readme-streak-stats.herokuapp.com/?user=Asanka999&theme=dark&hide_border=false" /> 
 </td>
 
 <td width="50%" align="center">
@@ -90,8 +90,8 @@
 
 ## <h3 align="center"><img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/IDEs.gif?raw=true" width="30" height="30" style="margin-right: 20px;">&nbsp;&nbsp;***Connect with me*** :</h3>
 <p align="center">
-  <a href="https://www.linkedin.com/in/rashmidulashani" target="blank"><img align="center" src="https://github.com/Scar1109/skill-icons/blob/main/icons/LinkedIn.svg" alt="rashmidulashani" height="50" width="50" /></a>
-  <a href="https://www.facebook.com/rash.mi.77398143" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="rashmidulashani" height="50" width="50" /></a>
+  <a href="https://www.linkedin.com/in/asanka999" target="blank"><img align="center" src="https://github.com/Scar1109/skill-icons/blob/main/icons/LinkedIn.svg" alt="rashmidulashani" height="50" width="50" /></a>
+  <a href="" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="rashmidulashani" height="50" width="50" /></a>
   <a href="https://www.youtube.com/@rash_code" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="rashcode" height="50" width="50" /></a>
 </p>
 
